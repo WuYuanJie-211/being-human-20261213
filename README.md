@@ -9,4 +9,5 @@ A one-line review of being human, written to `/output/entry.txt`.
 Run with Node's TypeScript support or any TS runner; no dependencies.
 The program validates the 1-180 character gate (counting UTF-8 characters,
 not just UTF-16 code units) before writing, and the output file is written
-with mode 0644.
+with mode 0644. Round 3 swaps in a shower-rehearsal review that collapses
+into a polite "no worries" face to face.
