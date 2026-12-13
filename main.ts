@@ -3,7 +3,7 @@ import { dirname } from "node:path";
 
 // Funniest One-Line Review of Being Human Wins — gate: 1-180 UTF-8 chars, one line.
 const review =
-  "Two stars: my body treats a mild email from my boss like a saber-toothed tiger entered the lobby.";
+  "One star: being human means biting your own cheek while eating, then getting mad at yourself.";
 
 const GATE_MAX = 180;
 
